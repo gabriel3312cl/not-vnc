@@ -1,0 +1,10 @@
+.build/
+build/
+target/
+*.o
+bench/bench
+bench/encoder
+*.h265
+key.txt
+.DS_Store
+dist/
